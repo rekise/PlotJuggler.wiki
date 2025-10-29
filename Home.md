@@ -55,7 +55,7 @@ ls -la install/lib/plotjuggler
 
 ```bash
 cd ~/plotjuggler_ws
-./install/lib/plotjuggler
+./install/lib/plotjuggler/plotjuggler
 ```
 
 ### Add to PATH (Optional)
