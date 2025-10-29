@@ -83,7 +83,7 @@ chmod +x linuxdeploy*.AppImage
 
 # Prepare AppDir
 mkdir -p AppDir/usr/bin
-cp -v install/bin/* AppDir/usr/bin
+cp -v install/lib/* AppDir/usr/bin
 
 # Get version from git
 cd src/PlotJuggler
