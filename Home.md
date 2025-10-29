@@ -29,7 +29,7 @@ mkdir -p ~/plotjuggler_ws
 cd ~/plotjuggler_ws
 
 # Clone PlotJuggler repository
-git clone https://github.com/facontidavide/PlotJuggler.git src/PlotJuggler
+git clone git@github.com:rekise/PlotJuggler.git -b release/3.10.11
 ```
 
 ### Step 2: Build PlotJuggler
