@@ -64,7 +64,7 @@ To run PlotJuggler from anywhere:
 
 ```bash
 # Add to your ~/.bashrc or ~/.zshrc
-echo 'export PATH="$HOME/plotjuggler_ws/install/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="$HOME/plotjuggler_ws/install/lib:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 
 # Now you can run from anywhere
