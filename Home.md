@@ -46,7 +46,7 @@ cmake --build build/PlotJuggler --config RelWithDebInfo --target install
 
 The executable will be located at:
 ```bash
-ls -la install/bin/plotjuggler
+ls -la install/lib/plotjuggler
 ```
 
 ## Running PlotJuggler
@@ -55,7 +55,7 @@ ls -la install/bin/plotjuggler
 
 ```bash
 cd ~/plotjuggler_ws
-./install/bin/plotjuggler
+./install/lib/plotjuggler
 ```
 
 ### Add to PATH (Optional)
